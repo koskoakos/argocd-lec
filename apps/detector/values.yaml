@@ -8,8 +8,8 @@ image:
   pullPolicy: IfNotPresent
 env:
   MODEL_VERSION: v3 # мітка model_version у метриках і на графіках Grafana
-  LATENCY_MS: "0" # «погана зміна»: постав "800" -> p95 стрибне, canary абортиться сам
-  LATENCY_JITTER_MS: "30" # випадкова добавка 0..N мс, щоб графік виглядав живим
+  LATENCY_MS: "555" # «погана зміна»: постав "800" -> p95 стрибне, canary абортиться сам
+  LATENCY_JITTER_MS: "50" # випадкова добавка 0..N мс, щоб графік виглядав живим
   SCORE_THRESHOLD: "0.5"
   MAX_SIDE: "640"
   ORT_THREADS: "1"
